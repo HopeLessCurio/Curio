@@ -1,7 +1,7 @@
 /* Service worker de Curio : appli disponible hors ligne, réponses Wikipédia et images mises en cache. */
-const VERSION = 'curio-v1';
+const VERSION = 'curio-v2';
 const SHELL = [
-  './', './index.html', './app.js', './fiches.js', './manifest.webmanifest',
+  './', './index.html', './app.js', './fiches.js', './fiches-2.js', './fiches-3.js', './fiches-4.js', './fiches-5.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './fonts/cormorant-600.woff2', './fonts/cormorant-700.woff2', './fonts/cormorant-600i.woff2',
   './fonts/sourcesans-400.woff2', './fonts/sourcesans-400i.woff2', './fonts/sourcesans-600.woff2', './fonts/sourcesans-700.woff2',
